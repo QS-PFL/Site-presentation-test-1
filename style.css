@@ -1,0 +1,618 @@
+/* 🌑 BODY */
+body {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  font-family: "New Rocker", cursive;
+  color: #D20103;
+  text-align: center;
+}
+
+/* 🔝 NAVBAR */
+.navbar {
+  font-family: "New Rocker", cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #D20103;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #D20103;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #D20103, 0 0 20px #D20103;
+}
+
+/* 🖤 SECTIONS */
+section {
+  padding: 6rem 2rem;
+  min-height: 100vh;
+}
+
+/* 🔘 BOUTON GOTH */
+.btn-goth {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  font-family: "New Rocker", cursive;
+  font-size: 1.2rem;
+  color: #D20103;
+  border: 2px solid #D20103;
+  border-radius: 6px;
+  text-decoration: none;
+  background: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.btn-goth:hover {
+  background: #D20103;
+  color: #000;
+  box-shadow: 0 0 15px #D20103, 0 0 30px #D20103;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0px #D20103; }
+  50% { box-shadow: 0 0 20px #D20103; }
+  100% { box-shadow: 0 0 0px #D20103; }
+}
+
+/* 🎨 GALERIE */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 1rem;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.album img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  border-radius: 0;
+  box-shadow: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.album img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 1);
+}
+
+.album p {
+  margin-top: 0.3rem;
+  font-family: "New Rocker", cursive;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* 📀 TITRE "MES PROJETS" */
+#projets {
+  position: relative;
+  padding-top: 2rem;
+}
+
+#projets h2 {
+  position: relative;
+  top: -50px;
+  font-family: "New Rocker", cursive;
+  font-size: 6rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 1);
+  letter-spacing: 4px;
+}
+
+/* ⚡ TITRE PRINCIPAL */
+h1 {
+  font-family: "New Rocker", cursive;
+  font-size: 6rem;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 1);
+  letter-spacing: 4px;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Effet glitch uniquement au hover */
+h1:hover {
+  text-shadow: 2px 2px #D20103, -2px -2px #fff;
+  animation: glitch 0.3s infinite;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(2px, -2px); }
+  60% { transform: translate(-1px, 1px); }
+  80% { transform: translate(1px, -1px); }
+  100% { transform: translate(0); }
+}
+
+/* 📝 TAGLINE machine à écrire */
+.tagline {
+  font-family: "New Rocker", cursive;
+  font-size: 1.5rem;
+  color: #fff;
+  margin-top: 1rem;
+  border-right: 2px solid #D20103;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 4s steps(50, end) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #D20103; }
+}
+
+/* 🌐 SCROLL FLUIDE */
+html {
+  scroll-behavior: smooth;
+}
+/* 🎨 COVER avec overlay */
+.cover {
+  position: relative;
+  display: inline-block;
+}
+
+.cover img {
+  display: block;
+  width: 250px;
+  height: 250px;
+  border: 3px solid #fff;
+  border-radius: 0;
+  transition: transform 0.3s ease;
+}
+
+.cover:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-family: "New Rocker", cursive;
+  font-size: 1rem;
+  text-align: center;
+  padding: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cover:hover .overlay {
+  opacity: 1;
+}
+
+/* 🎬 ANIMATION des sections au scroll */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+body {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle 300px at var(--x, 50%) var(--y, 50%), rgba(255,255,255,0.08), transparent 80%);
+  pointer-events: none;
+}
+
+@keyframes glitchPulse {
+  0%, 97%, 100% { text-shadow: 0 0 30px rgba(255,255,255,1); }
+  98% { text-shadow: 2px 2px #D20103, -2px -2px #fff; }
+}
+
+h1 {
+  animation: glitchPulse 5s infinite;
+}
+
+body {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  background-size: 200% 200%;
+  animation: bgMove 20s infinite alternate ease-in-out;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+#a-propos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 60vh;
+  padding: 4rem 2rem;
+}
+
+#a-propos h2 {
+  font-family: "New Rocker", cursive;
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255,255,255,0.8);
+  margin-bottom: 2rem;
+}
+
+.citation {
+  font-family: "New Rocker", cursive;
+  font-size: 1.8rem;
+  max-width: 800px;
+  color: #ccc;
+  line-height: 1.6;
+  font-style: italic;
+  text-shadow: 0 0 10px rgba(210,1,3,0.6);
+}
+.footer {
+  background: #000;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  margin-top: 4rem;
+  border-top: 1px solid #D20103;
+}
+
+.footer .socials {
+  margin-bottom: 0.8rem;
+}
+
+.footer .socials a {
+  font-size: 1.8rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.footer .socials a:hover {
+  color: #D20103;
+  text-shadow: 0 0 10px #D20103, 0 0 20px #D20103;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: #999;
+}
+/* ⚡ SECTION CONTACT ajustée */
+#contact {
+  padding: 6rem 2rem;
+  background: rgba(0, 0, 0, 0.6);
+  border-top: 1px solid #D20103;
+  text-align: center;
+  min-height: 50vh;
+}
+
+#contact .btn-goth {
+  margin-bottom: 2rem; /* ✅ espace sous le bouton */
+}
+
+#contact .socials {
+  margin: 1rem 0; /* ✅ espace vertical autour du logo */
+}
+
+#contact .socials a {
+  display: inline-block;
+  font-size: 2rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+#contact .socials a:hover {
+  color: #D20103;
+  text-shadow: 0 0 10px #D20103, 0 0 20px #D20103;
+}
+
+#contact .footer-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #999;
+}
+
+/* ✅ Corrige le bug des sections cachées */
+#contact.show,
+#a-propos.show,
+#projets.show,
+#accueil.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+/* ✅ Force la section Contact à être visible par défaut */
+#contact {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+/* Icône GitHub rond avec glow */
+.footer .socials a svg {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: 2px solid #D20103;
+  border-radius: 50%;
+  background: #000;
+  transition: all 0.3s ease;
+}
+
+/* Effet hover glow */
+.footer .socials a:hover svg {
+  background: #D20103;
+  fill: #000;
+  box-shadow: 0 0 15px #D20103, 0 0 30px #D20103;
+  transform: scale(1.1);
+}
+.footer .socials {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer .socials a svg {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: 2px solid #D20103;
+  border-radius: 50%;
+  background: #000;
+  transition: all 0.3s ease;
+}
+
+.footer .socials a:hover svg {
+  background: #D20103;
+  fill: #000;
+  box-shadow: 0 0 15px #D20103, 0 0 30px #D20103;
+  transform: scale(1.1);
+}
+/* Anim d’entrée au scroll */
+.album {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  transition: all 0.8s ease;
+}
+
+.album.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Effet 3D au hover */
+.cover img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.cover:hover img {
+  transform: rotateY(8deg) scale(1.05);
+  box-shadow: 0 15px 30px rgba(210,1,3,0.4);
+}
+.cover img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.cover:hover img {
+  transform: rotateY(8deg) scale(1.05);
+  box-shadow: 0 15px 30px rgba(210,1,3,0.4);
+}
+.separator {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #D20103, transparent);
+  animation: glitchLine 1.5s infinite;
+  margin: 3rem auto;
+  width: 80%;
+}
+
+@keyframes glitchLine {
+  0%, 100% { opacity: 0.8; transform: scaleX(1); }
+  50% { opacity: 0.4; transform: scaleX(1.05); }
+}
+body {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  background-size: 300% 300%;
+  animation: bgMove 25s infinite alternate ease-in-out;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+.citation {
+  font-family: "New Rocker", cursive;
+  font-size: 1.8rem;
+  max-width: 800px;
+  color: #ccc;
+  line-height: 1.6;
+  font-style: italic;
+  text-shadow: 0 0 10px rgba(210,1,3,0.6);
+  margin: 0 auto;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #D20103; }
+}
+/* === FADE-IN STAGGERED pour les albums === */
+.album {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  transition: all 0.8s ease;
+}
+
+.album.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* === GLITCH COVER HOVER === */
+.cover {
+  position: relative;
+  overflow: hidden;
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(210, 1, 3, 0.2),
+    rgba(210, 1, 3, 0.2) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  opacity: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.cover:hover::after {
+  opacity: 1;
+  animation: glitchScan 0.3s steps(2, start) infinite;
+}
+
+@keyframes glitchScan {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100%); }
+}
+
+/* === BOUTON GLITCH HOVER === */
+.btn-goth:hover {
+  position: relative;
+  animation: btnGlitch 0.15s linear 2;
+}
+
+@keyframes btnGlitch {
+  0% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(2px, -2px); }
+  60% { transform: translate(-1px, 1px); }
+  80% { transform: translate(1px, -1px); }
+  100% { transform: translate(0); }
+}
+
+/* === SÉPARATEUR GLITCH === */
+.separator {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #D20103, transparent);
+  animation: glitchLine 1.5s infinite;
+  margin: 3rem auto;
+  width: 80%;
+}
+
+@keyframes glitchLine {
+  0%, 100% { opacity: 0.8; transform: scaleX(1); }
+  50% { opacity: 0.4; transform: scaleX(1.05); }
+}
+/* Glitch loop pour titres */
+@keyframes glitchLoop {
+  0%, 90%, 100% { text-shadow: 0 0 30px rgba(255,255,255,1); transform: none; }
+  92% { text-shadow: 2px 2px #D20103, -2px -2px #fff; transform: translate(-2px, 2px); }
+  94% { text-shadow: -2px -2px #D20103, 2px 2px #fff; transform: translate(2px, -2px); }
+  96% { text-shadow: 2px -2px #fff, -2px 2px #D20103; transform: translate(-1px, 1px); }
+  98% { text-shadow: -2px 2px #fff, 2px -2px #D20103; transform: translate(1px, -1px); }
+}
+
+h1, h2 {
+  animation: glitchLoop 6s infinite; /* ✅ toutes les 6 secondes */
+}
+/* Scroll progress bar */
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #D20103;
+  width: 0%;
+  z-index: 2000;
+  box-shadow: 0 0 10px #D20103, 0 0 20px #D20103;
+}
+/* Effet glitch bouton */
+.btn-goth {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-goth::before,
+.btn-goth::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  width: 100%;
+  color: #D20103;
+  background: transparent;
+  clip: rect(0, 0, 0, 0);
+}
+
+.btn-goth::before {
+  animation: glitchBtn 2s infinite linear alternate-reverse;
+  color: #fff;
+}
+
+.btn-goth::after {
+  animation: glitchBtn 2s infinite linear alternate-reverse;
+  color: #D20103;
+}
+
+@keyframes glitchBtn {
+  0% { clip: rect(0, 9999px, 0, 0); }
+  10% { clip: rect(10px, 9999px, 40px, 0); transform: translate(-2px, -2px); }
+  20% { clip: rect(5px, 9999px, 20px, 0); transform: translate(2px, 2px); }
+  30% { clip: rect(15px, 9999px, 30px, 0); transform: translate(-1px, 1px); }
+  40% { clip: rect(25px, 9999px, 35px, 0); transform: translate(1px, -1px); }
+  100% { clip: rect(0, 9999px, 0, 0); transform: none; }
+}
+ #matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* reste derrière tout */
+  background: transparent;
+}
